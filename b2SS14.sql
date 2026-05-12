@@ -26,6 +26,7 @@ create procedure TransferBed (
     in p_new_bed_id int
 ) 
 begin 
+	-- nếu như xảy ra lỗi thì sẽ rollback luôn tại đay
 	declare exit handler for sqlexception	
 	begin
 		rollback;
